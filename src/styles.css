@@ -1,0 +1,23 @@
+body {
+  font-family: serif;
+  margin: 40px;
+}
+
+h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.textbox {
+  width: 600px;
+  height: 150px;
+  font-size: 18px;
+  padding: 10px;
+  border: 2px solid #888;
+  border-radius: 5px;
+}
+
+.suggestion {
+  margin-top: 20px;
+  font-size: 22px;
+}
